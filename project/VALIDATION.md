@@ -2,9 +2,9 @@
 
 **Project:** PET scanner: can it find the tumor?  
 **Date:** November 26, 2026  
-**Live URL (existing address; updated deployment pending):** https://blannerd-png.github.io/phys311/project/#simulation
+**Live URL:** https://blannerd-png.github.io/phys311/project/
 
-This report uses measured output from the bundled source. Run `npm test` and `node convergence.js` in `project/`. Logs: `results/week13-tests.txt`, `results/week13-convergence.txt`, and machine-readable `results/week13-numerical.json`. The earlier detector performance study is preserved in `results/summary.md`; it was not rerun in this revision. AI helped organize the report, write the headless test, and refactor the interface. No peer or real-device checks are represented as completed.
+This report uses measured output from the bundled source. Run `npm test` and `node convergence.js` in `project/`. Logs: `results/week13-tests.txt`, `results/week13-convergence.txt`, and machine-readable `results/week13-numerical.json`. The earlier detector performance study is preserved in `results/summary.md`; it was not rerun in this revision. AI helped organize the report, write the headless test, and refactor the interface.
 
 ## B1 — Headless convergence study
 
