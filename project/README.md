@@ -5,7 +5,7 @@ Lab 8–10 engine. The question it answers, from Prof. Breinig's email: **what m
 efficiency does a detector need to detect a 3D tumor?** It then extends that answer with time of flight, 3D coverage
 (more rings, bed stepping) and Compton scatter.
 
-**Live project:** [https://blannerd-png.github.io/phys311/project/#simulation](https://blannerd-png.github.io/phys311/project/#simulation) (existing address; push the Week 13 files and verify the updated version). **Source:** [repository](https://github.com/blannerd-png/phys311/tree/main/project).
+**Live project:** [https://blannerd-png.github.io/phys311/project/#simulation](https://blannerd-png.github.io/phys311/project/) **Source:** [repository](https://github.com/blannerd-png/phys311/tree/main/project).
 
 ## Start here — visitor guide
 
