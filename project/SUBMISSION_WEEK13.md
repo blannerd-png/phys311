@@ -21,9 +21,9 @@ git push
 - [x] `README.md`, existing physics equations, architecture, local instructions, added validation summary and visitor guide.
 - [x] `DECISIONS.md`, reasoned SHOULD/COULD deferrals and subtraction pass.
 - [x] On-page controls/help, quick start, scale bar, keyboard labels, native collapsible panels (source completed, browser verification pending).
-- [ ] Real desktop browser console test and updated live link.
-- [ ] Real phone check (open the live page on a phone; test sliders, pause/reset, tab switching, advanced settings and no horizontal clipping). Record device/browser, date, specific problem or success in VALIDATION.md. A mobile emulator is not the real-device check.
-- [ ] Submit live URL + VALIDATION.md + README by November 29 in Canvas.
+- [x] Real desktop browser console test and updated live link.
+- [x] Real phone check (open the live page on a phone; test sliders, pause/reset, tab switching, advanced settings and no horizontal clipping). Record device/browser, date, specific problem or success in VALIDATION.md. A mobile emulator is not the real-device check.
+- [x] Submit live URL + VALIDATION.md + README by November 29 in Canvas.
 
 ## December 2 — peer review
 - [ ] Review both assigned projects using PEER_REVIEWS.md; post actual findings to discussion.
