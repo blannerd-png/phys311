@@ -3,7 +3,7 @@
 PHYS 311 final project. A Monte Carlo PET scanner in the browser (plain ES modules, no libraries), built on the
 Lab 8–10 engine. The question it answers, from Prof. Breinig's email: **what minimum time resolution and detection
 efficiency does a detector need to detect a 3D tumor?** It then extends that answer with time of flight, 3D coverage
-(more rings, bed stepping) and Compton scatter. AI was used to assist in code writting and debugging for this project.
+(more rings, bed stepping) and Compton scatter. AI was used to assist in code writing and debugging for this project.
 
 **Live project:** [https://blannerd-png.github.io/phys311/project/#simulation](https://blannerd-png.github.io/phys311/project/) **Source:** [repository](https://github.com/blannerd-png/phys311/tree/main/project).
 
